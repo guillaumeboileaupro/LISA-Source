@@ -42,3 +42,7 @@ Deliver independent CLI, Python API and notebook examples with small authorized 
 - Numerical claims require reproducible reference calculations and documented tolerances.
 - Performance evidence includes elapsed time, memory use, data size and numerical agreement.
 - Linux releases include installation and direct-use examples.
+
+## Operational acceptance
+
+The [implementation sequence](DEV_PLAN.md#implementation-sequence-and-acceptance) defines concrete, independently testable checkpoints for the functional requirements. The [backlog](TODO.md#implementation-checkpoints) tracks the corresponding implementation status.

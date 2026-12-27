@@ -54,3 +54,18 @@ Deliver independent CLI, Python API and notebook examples with small authorized 
 2. Implement the domain-specific functionality and compare against documented references.
 3. Integrate compatible dependency releases with contract tests.
 4. Qualify Linux distribution artifacts and document limitations.
+
+## Implementation sequence and acceptance
+
+Own LISA observation adapters of detector-independent signals, population catalogs and injection datasets. Use LISA-TDI for response and DWDs/EMRIs for physical source models.
+
+Start with contracts and independently runnable synthetic fixtures. Implement model families in isolation; integrate only compatible interfaces. Run scientific reference comparisons separately from software checks.
+
+| Checkpoint | Parent | Work | Acceptance evidence |
+| --- | --- | --- | --- |
+| LS-02.1 | LS-02 | Project source waveforms with orbital response | Validate time origin, frame, polarization and channel conventions on single-source fixtures; compare with an identified independent response. |
+| LS-03.1 | LS-03 | Connect DWD and EMRI catalogue adapters | Validate required fields, rates versus counts, weights, units and model identifiers; keep dependency extras optional. |
+| LS-03.2 | LS-03 | Develop time-dependent foreground projection | Construct segment-dependent Galactic foreground observations with explicit source directions and orbit configuration; compare averaged and segmented spectra. |
+| LS-04.1 | LS-04 | Develop controlled overlapping-source injections | Keep truth, noise and estimated outputs separate; generate deterministic single-source, two-source and population fixtures. |
+
+Record the exact test command, input/model versions, expected quantities and tolerance rationale in the validation documentation. Mark a checkpoint complete only when its required evidence exists.
