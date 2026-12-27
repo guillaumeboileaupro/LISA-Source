@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, cite its released version."
+title: "LISA-Source"
+type: software
+authors:
+  - family-names: Boileau
+    given-names: Guillaume
+repository-code: "https://github.com/guillaumeboileaupro/LISA-Source"
+license: GPL-3.0-only
