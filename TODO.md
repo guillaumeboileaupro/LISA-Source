@@ -20,3 +20,8 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 
 - [ ] First project a single independently validated waveform into explicitly calibrated fractional-frequency links, then XYZ/AET with a named TDI generation. Compare an independent response for fixed sky, polarization and time origin.
 - [ ] Add independent short DWD/EMRI injections and no-injection controls only after noise/response qualification; compare component truth and summed samples.
+
+## Next integrated scientific milestones (2026-12-29)
+
+- [ ] **LS-02.2**: Connect a detector-independent complex harmonic to the LISA-TDI finite-arm plane-wave API using explicit propagation sign, phase origin and polarization basis. Compare emitted and projected phase, TDI-1/TDI-2 sample support, and independent reference after frame/label conversion.
+- [ ] **LS-03.3 / LS-04.2**: Once broadband response is qualified, project separately generated DWD and EMRI components into a common valid time grid, preserve independent noise seeds and GW-Core provenance, verify sample and complex CSD closure, then compute segmented population spectra without assuming stationary detector response.
