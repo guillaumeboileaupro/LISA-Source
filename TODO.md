@@ -15,3 +15,8 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 - [ ] **LS-03.1 - Connect DWD and EMRI catalogue adapters**: Validate required fields, rates versus counts, weights, units and model identifiers; keep dependency extras optional.
 - [ ] **LS-03.2 - Develop time-dependent foreground projection**: Construct segment-dependent Galactic foreground observations with explicit source directions and orbit configuration; compare averaged and segmented spectra.
 - [ ] **LS-04.1 - Develop controlled overlapping-source injections**: Keep truth, noise and estimated outputs separate; generate deterministic single-source, two-source and population fixtures.
+
+## Observation and spectral qualification checkpoints
+
+- [ ] First project a single independently validated waveform into explicitly calibrated fractional-frequency links, then XYZ/AET with a named TDI generation. Compare an independent response for fixed sky, polarization and time origin.
+- [ ] Add independent short DWD/EMRI injections and no-injection controls only after noise/response qualification; compare component truth and summed samples.
