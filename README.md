@@ -12,7 +12,9 @@ The scientific requirements and interface design are defined. Model implementati
 
 ## Technology
 
-Python; optional Rust and C++ numerical kernels. Linux is the target platform. Releases are distributed through GitHub Releases and applicable Python and Conda package channels.
+Rust-first production on Linux; independent C++20 scientific and CUDA/ROCm backends where justified. Python is a reference, notebook/CLI interface or framework-specific adapter, not the sole production engine. PyO3 binds Rust and pybind11 binds C++; common versioned data contracts, parallel CPU and distributed Slurm/HTCondor task design are required from the start. No unconditional CUDA dependency or silent backend fallback.
+
+Consume native GW-Sources/DWDs/EMRIs model contracts; implement detector-side source scheduling and projections in Rust without duplicating TDI response or population models.
 
 ## Dependencies
 

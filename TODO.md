@@ -25,3 +25,8 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 
 - [ ] **LS-02.2**: Connect a detector-independent complex harmonic to the LISA-TDI finite-arm plane-wave API using explicit propagation sign, phase origin and polarization basis. Compare emitted and projected phase, TDI-1/TDI-2 sample support, and independent reference after frame/label conversion.
 - [ ] **LS-03.3 / LS-04.2**: Once broadband response is qualified, project separately generated DWD and EMRI components into a common valid time grid, preserve independent noise seeds and GW-Core provenance, verify sample and complex CSD closure, then compute segmented population spectra without assuming stationary detector response.
+
+## Native-first architecture correction
+
+- [ ] **Native production gate**: Consume native GW-Sources/DWDs/EMRIs model contracts; implement detector-side source scheduling and projections in Rust without duplicating TDI response or population models. Record owned native API, shared data schema, independent scientific parity, Linux build, parallel CPU and bounded-memory measurements. Qualify CUDA/ROCm and distributed execution by workload; do not close this gate on documentation or Python-only tests.
+- [ ] **Constants and configuration gate**: Audit all physical literals and consume versioned GW-Constants where applicable; retain explicit configuration, reference fixtures and historical parameter sets; test unit and binary64 parity.
