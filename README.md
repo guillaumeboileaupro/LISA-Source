@@ -8,7 +8,7 @@ LISA source and population adapters, detector-projected waveforms, injection dat
 
 ## Development status
 
-The scientific requirements and interface design are defined. Model implementations and physical validation are planned.
+`lisa_source.project_binary` projects one monochromatic circular binary into the six links and the X, Y, Z channels on an analytic orbit, with validity masks and a manifest. It is a numerical fixture. Chirping waveforms, populations, mission orbits and physical validation are planned.
 
 ## Technology
 
@@ -20,9 +20,9 @@ Consume native GW-Sources/DWDs/EMRIs model contracts; implement detector-side so
 
 | Repository | Integration role |
 | --- | --- |
-| [GW-Core](https://github.com/guillaumeboileaupro/GW-Core) | Planned required integration dependency |
-| [GW-Sources](https://github.com/guillaumeboileaupro/GW-Sources) | Planned required integration dependency |
-| [LISA-TDI](https://github.com/guillaumeboileaupro/LISA-TDI) | Planned required integration dependency |
+| [GW-Core](https://github.com/guillaumeboileaupro/GW-Core) | Required, pinned to a commit in `pyproject.toml` |
+| [GW-Sources](https://github.com/guillaumeboileaupro/GW-Sources) | Required, pinned to a commit in `pyproject.toml` |
+| [LISA-TDI](https://github.com/guillaumeboileaupro/LISA-TDI) | Required, pinned to a commit in `pyproject.toml` |
 | [DWDs](https://github.com/guillaumeboileaupro/DWDs) | Optional adapter or integration |
 | [EMRIs](https://github.com/guillaumeboileaupro/EMRIs) | Optional adapter or integration |
 | [CATpyLISA](https://github.com/guillaumeboileaupro/CATpyLISA) | Optional adapter or integration |
@@ -32,6 +32,8 @@ Consume native GW-Sources/DWDs/EMRIs model contracts; implement detector-side so
 
 ```bash
 python3 scripts/check_specification.py
+python -m pip install -e ".[native]"
+python -m unittest discover -s tests -v
 ```
 
 - [Requirements](SPECIFICATIONS.md)
@@ -40,6 +42,7 @@ python3 scripts/check_specification.py
 - [Tasks](TODO.md)
 - [Validation](docs/VALIDATION.md)
 - [User workflows](docs/USER_EXPERIENCE.md)
+- [Notebook interface](docs/NOTEBOOK_INTERFACE.md)
 
 ## Licence
 
