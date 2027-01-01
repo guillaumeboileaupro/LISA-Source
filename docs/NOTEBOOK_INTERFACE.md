@@ -50,6 +50,19 @@ Conventions: links are ordered `12, 21, 13, 31, 23, 32`, sender then receiver. T
 
 **Validity.** The model is one leading-order quadrupole harmonic with constant frequency. `project_binary` rejects a waveform interval if the neglected frequency drift changes the phase by more than 0.1 rad. Response terms of order v/c and relativistic light times are neglected.
 
+## External comparison
+
+`tests/test_external_response.py` compares the six links with [LISA GW Response](https://pypi.org/project/lisagwresponse/) 4.0.0 (BSD 3-Clause), a separate simulator. It covers 12 source and sky settings at two epochs and nine inclination and polarization cases. The limit is 1e-6 relative to the largest link value; the largest difference measured over 40 cases is 3.3e-8.
+
+| Convention | LISA GW Response | LISA-Source |
+| --- | --- | --- |
+| Link label | Receiver, then emitter | Sender, then receiver |
+| Polarization basis | (u', v') = (v, -u) | (u, v) |
+| Initial phase | phi0 | -`phase_rad` |
+| Polarization angle, sky angles | Same | Same |
+
+Wrong signs of the phase, polarization angle or inclination, a sky error of 0.01 rad and a time error of 20 s are all detected. Both codes use the same analytic orbit and neglect terms of order v/c. To run the test, install the `external-test` extra.
+
 ## Source families
 
 | Family | Status |
@@ -62,11 +75,11 @@ Conventions: links are ordered `12, 21, 13, 31, 23, 32`, sender then receiver. T
 
 ## Qualification status and blockers
 
-The evidence level is **numerical fixture**. The two binaries are illustrative parameter sets, not verification binaries, and the signals contain no noise. The independent result shares the orbit model and the leading-order response equation with LISA-TDI; it does not replace a comparison with an external simulator. All content is generated under GPL-3.0-only; no external data are used.
+The evidence level is **numerical fixture**. The two binaries are illustrative parameter sets, not verification binaries, and the signals contain no noise. The independent result shares the orbit model and the leading-order response equation with LISA-TDI; the external comparison below does not use LISA-TDI. All content is generated under GPL-3.0-only; no external data are used.
 
 | Open item | Consequence for notebooks |
 | --- | --- |
-| LS-02.1, orbital waveform projection | No comparison with an external response code or mission orbit |
+| Mission orbit | The external comparison uses the same analytic orbit; no ESA orbit is tested |
 | LS-03.1, LS-03.2, populations and foreground | No DWD or EMRI catalogue adapter |
 | LS-04.1, injections | No noise and no overlapping sources; truth and noise are not combined |
 | Native production gate | The response is native; the composition in this package is Python |
