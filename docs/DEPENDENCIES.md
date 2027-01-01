@@ -2,9 +2,9 @@
 
 | Repository | Integration role |
 | --- | --- |
-| [GW-Core](https://github.com/guillaumeboileaupro/GW-Core) | Planned required integration dependency |
-| [GW-Sources](https://github.com/guillaumeboileaupro/GW-Sources) | Planned required integration dependency |
-| [LISA-TDI](https://github.com/guillaumeboileaupro/LISA-TDI) | Planned required integration dependency |
+| [GW-Core](https://github.com/guillaumeboileaupro/GW-Core) | Required, pinned to a commit in `pyproject.toml` |
+| [GW-Sources](https://github.com/guillaumeboileaupro/GW-Sources) | Required, pinned to a commit in `pyproject.toml` |
+| [LISA-TDI](https://github.com/guillaumeboileaupro/LISA-TDI) | Required, pinned to a commit in `pyproject.toml` |
 | [DWDs](https://github.com/guillaumeboileaupro/DWDs) | Optional adapter or integration |
 | [EMRIs](https://github.com/guillaumeboileaupro/EMRIs) | Optional adapter or integration |
 | [CATpyLISA](https://github.com/guillaumeboileaupro/CATpyLISA) | Optional adapter or integration |

@@ -12,6 +12,7 @@
 Complete these checkpoints within their parent tasks; keep the parent open until its acceptance checks are satisfied.
 
 - [ ] **LS-02.1 - Project source waveforms with orbital response**: Validate time origin, frame, polarization and channel conventions on single-source fixtures; compare with an identified independent response.
+- **LS-02.1 (partial)**: One monochromatic binary is projected into links and TDI-2 channels on an analytic equal-arm orbit and compared with a separate evaluation of light times, links and paths. A mission orbit and an external response code remain open. See [notebook interface](docs/NOTEBOOK_INTERFACE.md).
 - [ ] **LS-03.1 - Connect DWD and EMRI catalogue adapters**: Validate required fields, rates versus counts, weights, units and model identifiers; keep dependency extras optional.
 - [ ] **LS-03.2 - Develop time-dependent foreground projection**: Construct segment-dependent Galactic foreground observations with explicit source directions and orbit configuration; compare averaged and segmented spectra.
 - [ ] **LS-04.1 - Develop controlled overlapping-source injections**: Keep truth, noise and estimated outputs separate; generate deterministic single-source, two-source and population fixtures.
